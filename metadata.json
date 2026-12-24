@@ -1,0 +1,6 @@
+{
+  "name": "RoboVolt",
+  "description": "An independent dark-mode electronics development environment featuring a C/C++ code editor, visual breadboard wiring workspace, local project management, and optional session-only BYOK AI coding assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
